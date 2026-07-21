@@ -1,0 +1,8 @@
+{
+  "name": "PropertyFlow OS",
+  "description": "A complete SaaS platform for Property Service and CRM operations, featuring a public booking site and internal CRM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
